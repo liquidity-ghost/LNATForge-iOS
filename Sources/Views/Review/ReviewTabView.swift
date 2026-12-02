@@ -115,7 +115,7 @@ public struct ReviewTabView: View {
                     .padding(.bottom, 2)
 
                     launchCard(
-                        title: "Official Test Version 1",
+                        title: "Exam 1",
                         subtitle: "12 passages · 42 questions · 95 mins",
                         buttonTitle: "Start Test",
                         iconName: "play.fill",
@@ -125,7 +125,7 @@ public struct ReviewTabView: View {
                     }
 
                     launchCard(
-                        title: "Official Test Version 2",
+                        title: "Exam 2",
                         subtitle: "12 passages · 42 questions · 95 mins",
                         buttonTitle: "Start Test",
                         iconName: "play.fill",

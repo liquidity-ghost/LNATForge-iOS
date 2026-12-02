@@ -17,11 +17,11 @@
 		8466CF854955E5CC371C3CC0 /* StoryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8326192AD79C2388B3B90911 /* StoryCardView.swift */; };
 		8B49898D9381B1D2DE0190A4 /* ReviewTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56CD19DA180E11DDDEFB45DC /* ReviewTabView.swift */; };
 		92C3B51ECBAF10499AC47C2E /* FormattedBlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A014BDAE0A5CF45EE0050106 /* FormattedBlockView.swift */; };
+		A04D5A0383A924A8F584F00E /* mockTests.json in Resources */ = {isa = PBXBuildFile; fileRef = A64359F6D49E5AFEB4B7CADE /* mockTests.json */; };
+		A223CCC17AFDEA18AE951A44 /* DiagnosticsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AF5A14A00E431BFBF06A1D /* DiagnosticsEngine.swift */; };
 		AA1100010001000100010002 /* NavigationPopGestureSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1100010001000100010001 /* NavigationPopGestureSupport.swift */; };
 		AA1100020002000200020002 /* CreditPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1100020002000200020001 /* CreditPopupView.swift */; };
 		AA1100030003000300030002 /* PassageReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1100030003000300030001 /* PassageReaderView.swift */; };
-		A04D5A0383A924A8F584F00E /* mockTests.json in Resources */ = {isa = PBXBuildFile; fileRef = A64359F6D49E5AFEB4B7CADE /* mockTests.json */; };
-		A223CCC17AFDEA18AE951A44 /* DiagnosticsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AF5A14A00E431BFBF06A1D /* DiagnosticsEngine.swift */; };
 		B4746DE6778D64D0248C72D9 /* ExamBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6A93749639DB0AC462C868A /* ExamBuilder.swift */; };
 		B6CD6EFE0670BC37EC6320A0 /* ContentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9FFF50A49A23467B01BAC1A /* ContentStore.swift */; };
 		B9232F00250F485599F30AA4 /* section-b-prompts.json in Resources */ = {isa = PBXBuildFile; fileRef = 6A1DFA9F172AA6C0885BFC15 /* section-b-prompts.json */; };
@@ -374,10 +374,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6YWQHJSZ5R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "LNAT Forge";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -460,10 +463,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6YWQHJSZ5R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "LNAT Forge";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

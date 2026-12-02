@@ -134,7 +134,7 @@ public final class MockSessionRecord {
         let ids = passageIds
         if ids.count > 2 {
             let isPaper2 = ids.allSatisfy { $0.hasPrefix("p2-") }
-            return isPaper2 ? "Official Test Version 2" : "Official Test Version 1"
+            return isPaper2 ? "Exam 2" : "Exam 1"
         }
         return "Quick Session"
     }

@@ -61,7 +61,7 @@ public enum ExamBuilder {
 
         return BuiltMockExam(
             mode: mode,
-            label: mode == .paper2 ? "Official Test Version 2" : "Official Test Version 1",
+            label: mode == .paper2 ? "Exam 2" : "Exam 1",
             passageIds: passageIds,
             items: items,
             durationSeconds: 95 * 60

@@ -27,7 +27,7 @@ Free, open-source, offline-first, and ad-free forever.
 | :--- | :--- | :--- |
 | **Section A Skills** | **6 core topics** | *Main Conclusion*, *Unstated Assumptions*, *Logical Flaws*, *Strengthen & Weaken*, *Strict Inference*, *Parallel Reasoning* |
 | **Interactive Story Cards** | **30 cards** | 12 concept primers + 18 drills (2 lessons & 3 drills per skill) |
-| **Full-Length Mock Papers** | **2 papers** | Official Test Version 1 & Version 2 — 12 passages · 42 questions · 95 mins each (23 unique passages) |
+| **Full-Length Mock Papers** | **2 papers** | Exam 1 & Exam 2 — 12 passages · 42 questions · 95 mins each (23 unique passages) |
 | **Quick Sessions** | **18-minute sprints** | 2 randomized unique passages for daily timed pacing practice |
 | **Section B Essay Prompts** | **19 prompts** | *Law & Ethics*, *Politics & Society*, *Economics & Tech*, and *Culture & Rights* |
 
